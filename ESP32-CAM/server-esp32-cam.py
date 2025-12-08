@@ -10,8 +10,8 @@ from datetime import datetime
 # --------------------
 ESP32_CAM_URL = "http://192.168.8.116/capture"
 
-BASE_API_PATH = "http://localhost:5000/api/v1"
-# BASE_API_PATH = "https://teletubjed-be.vercel.app/api/v1"
+# BASE_API_PATH = "http://localhost:5000/api/v1"
+BASE_API_PATH = "https://teletubjed-be.vercel.app/api/v1"
 
 SELECT_API = f"{BASE_API_PATH}/focus/select"
 START_API = f"{BASE_API_PATH}/history"
